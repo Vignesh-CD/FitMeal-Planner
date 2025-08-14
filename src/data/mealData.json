@@ -1,0 +1,58 @@
+{
+  "Breakfast": [
+    {
+      "name": "Apple",
+      "image": "Apple.png"
+    },
+    {
+      "name": "Glass of Milk",
+      "image": "Glass of Milk.png"
+    },
+    {
+      "name": "Bread",
+      "image": "Bread.png"
+    }
+  ],
+  "Lunch": [
+    {
+      "name": "Rice",
+      "image": "Rice.png"
+    },
+    {
+      "name": "Chicken",
+      "image": "Chicken.png"
+    },
+    {
+      "name": "Salad",
+      "image": "Salad.png"
+    }
+  ],
+  "Dinner": [
+    {
+      "name": "Idli",
+      "image": "Idli.png"
+    },
+    {
+      "name": "Soup",
+      "image": "Soup.png"
+    },
+    {
+      "name": "Bread",
+      "image": "Bread.png"
+    }
+  ],
+  "Snacks": [
+    {
+      "name": "Noodles",
+      "image": "Noodles.png"
+    },
+    {
+      "name": "Apple",
+      "image": "Apple.png"
+    },
+    {
+      "name": "Salad",
+      "image": "Salad.png"
+    }
+  ]
+}
